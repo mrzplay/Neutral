@@ -114,7 +114,7 @@
     {
         "id": "9487056",
         "name": "Sansad TV 1",
-        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/ca626f335d7647178e790a05cf1c9ffa/version/0",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/599cdaeda82a49bda2daf6f649eb2065/version/0",
         "clearkey": "",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sansad_TV_HD/hls_fta/Sansad_TV_HD.m3u8"
     },
@@ -185,7 +185,7 @@
         "id": "9624894",
         "name": "Zee Bangla Sonar",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/f508a6918aac461382774c4a34f50c30/version/0",
-        "clearkey": "956dd9f11ebe4d2ab810433866b4128f:3ff21c80e3a8985a276028403b08b4cf",
+        "clearkey": "956dd9f11ebe4d2ab810433866b4128f:e605f5eb7062d332ebe973d0ae3e01e6",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bangla_Cinema/dash/Zee_Bangla_Cinema.mpd"
     },
     {
@@ -205,7 +205,7 @@
     {
         "id": "9624887",
         "name": "Zee Biskope",
-        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/097a839840ae4dd3acde3233b9a05a78/version/0",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/bb424c74bfd54392a86b4a343996b6d5/version/0",
         "clearkey": "424bbfbf16a943549474d6da8d697944:f1ba4cde69c0348fb1079c1c47930bce",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Biskope/dash/Zee_Biskope.mpd"
     },
@@ -219,7 +219,7 @@
     {
         "id": "9825964",
         "name": "Zee Business",
-        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/0eee91d012274ebd863d40ddfb7e497d/version/0",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/8a899c003ff8408982cb4f8d85b3992d/version/0",
         "clearkey": "f929adb2d0e2442e8a4aa2e425457048:8905c2c760065ee4927faa227f35525c",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Business/dash/Zee_Business.mpd"
     },
