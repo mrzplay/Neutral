@@ -1,371 +1,378 @@
 [
     {
         "id": "9487112",
-        "name": "&Pictures HD",
+        "name": "&Pictures HD By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/75364a7b9f09477b9ee80016a6440b6b/version/0",
         "clearkey": "b6e4653a158442eba334c34062a42f55:e34221fa486815f2a26d29e801bc1287",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/And_Pictures_HD/dash/And_Pictures_HD.mpd"
     },
     {
         "id": "9487113",
-        "name": "&Tv HD",
+        "name": "&Tv HD By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/6ce923e690114400bcdc43ea7a3b27be/version/0",
         "clearkey": "a8e4f211c2fa4cf586f9a12d402e4ec8:2b224c4e0aabe6dee52041b62b9bb710",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/And_Tv_HD/dash/And_Tv_HD.mpd"
     },
     {
         "id": "9487075",
-        "name": "9X Jalwa",
+        "name": "9X Jalwa By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/bab798478e714be3a5ae861fc04606f0/version/0",
         "clearkey": "",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/9X_Jalwa/hls_fta/9X_Jalwa.m3u8"
     },
     {
         "id": "9487069",
-        "name": "9X Jhakaas",
+        "name": "9X Jhakaas By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/1da89d8c25f0491e8ed1a9c1d0b716fb/version/0",
         "clearkey": "",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/9X_Jhakaas/hls_fta/9X_Jhakaas.m3u8"
     },
     {
         "id": "9487073",
-        "name": "9X Tashan",
+        "name": "9X Tashan By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/2481ada1cd354fe3a5b6abed499a2191/version/0",
         "clearkey": "",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/9X_Tashan/hls_fta/9X_Tashan.m3u8"
     },
     {
         "id": "9487071",
-        "name": "9XM",
+        "name": "9XM By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/18981b21fabf41f9832523ad441963f8/version/0",
         "clearkey": "",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/9XM/hls_fta/9XM.m3u8"
     },
     {
         "id": "9624885",
-        "name": "Anmol Cinema 2",
+        "name": "Anmol Cinema 2 By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/74146d693d6640009a5ed2db2e0c9643/version/0",
         "clearkey": "5dafa2334f7742b5befc5eff83369bf4:c4ae883ab6cc8955aa219dc0aeaa3063",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Anmol_Cinema_2/dash/Anmol_Cinema_2.mpd"
     },
     {
+        "id": "9624883",
+        "name": "Big Magic By Premium PlugX",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/a4225f7d32c549638e3c8926a78079e6/version/0",
+        "clearkey": "03b65958e6314021b11f2f343d209c01:9dcdefdf2e50f2fb6d9404cb868f6fb9",
+        "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Big_Magic/dash/Big_Magic.mpd"
+    },
+    {
         "id": "9487060",
-        "name": "DD Bharti",
+        "name": "DD Bharti By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/9ac9516189654175bffc220b723e928d/version/0",
         "clearkey": "",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/DD_Bharti/hls_fta/DD_Bharti.m3u8"
     },
     {
         "id": "9487068",
-        "name": "DD National",
+        "name": "DD National By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/28b8bef7e39548d0ab6ab86d4bbb5e88/version/0",
         "clearkey": "",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/DD_National/hls_fta/DD_National.m3u8"
     },
     {
         "id": "9487081",
-        "name": "ET Now",
+        "name": "ET Now By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/81f431adc0714cff84be95b33d9b1b83/version/0",
         "clearkey": "4aa1b7712f4946d49e8b7e3735d0b014:d2d9c988177fbab3b36510ad85123e46",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/ET_Now/dash/ET_Now.mpd"
     },
     {
         "id": "9487064",
-        "name": "Fakt Marathi",
+        "name": "Fakt Marathi By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/a924cd82e1d44b9cad4a6f62daee5126/version/0",
         "clearkey": "",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Fakt_Marathi/hls_fta/Fakt_Marathi.m3u8"
     },
     {
         "id": "9487063",
-        "name": "Music India",
+        "name": "Music India By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/9bc111a3d6f04e5bad9483462ed48e28/version/0",
         "clearkey": "",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Music_India/hls_fta/Music_India.m3u8"
     },
     {
         "id": "9487062",
-        "name": "News Nation",
+        "name": "News Nation By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/9c50bb3d0a9341a1a631f1423591afef/version/0",
         "clearkey": "",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/News_Nation/hls_fta/News_Nation.m3u8"
     },
     {
         "id": "9487053",
-        "name": "Sangeet Bangla",
+        "name": "Sangeet Bangla By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/ebd2edebccb641a58ae57956dd4ccfb8/version/0",
         "clearkey": "",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sangeet_Bangla/hls_fta/Sangeet_Bangla.m3u8"
     },
     {
         "id": "9487059",
-        "name": "Sangeet Bhojpuri",
+        "name": "Sangeet Bhojpuri By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/032d38ed29b54e51a6e0575bd9e0d837/version/0",
         "clearkey": "",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sangeet_Bhojpuri/hls_fta/Sangeet_Bhojpuri.m3u8"
     },
     {
         "id": "9487056",
-        "name": "Sansad TV 1",
+        "name": "Sansad TV 1 By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/ca626f335d7647178e790a05cf1c9ffa/version/0",
         "clearkey": "",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sansad_TV_HD/hls_fta/Sansad_TV_HD.m3u8"
     },
     {
         "id": "9487058",
-        "name": "Sansad TV 2",
+        "name": "Sansad TV 2 By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/f6ace40e05bd435184b232ca5d67fc62/version/0",
         "clearkey": "",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sansad_TV_2_HD/hls_fta/Sansad_TV_2_HD.m3u8"
     },
     {
         "id": "9624886",
-        "name": "Unite8 Sports 1 HD",
+        "name": "Unite8 Sports 1 HD By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/396cbd0f0e8d492db65b304859af478d/version/0",
         "clearkey": "371df2f8c5b84fdb83c2ef1460037740:a12aba4fd8b8a07d4cf4612a70950aca",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd"
     },
     {
         "id": "9624884",
-        "name": "Unite8 Sports 2 HD",
+        "name": "Unite8 Sports 2 HD By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/03fc75c46d9a4b8daff3ef58d77c5bc7/version/0",
         "clearkey": "e1d3192820b64cdd900c9f1303a87b9e:fe62bc6b2f8765e0e1833c6f6315dc84",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_2_HD/dash/Unite8_Sports_2_HD.mpd"
     },
     {
         "id": "9487082",
-        "name": "Wion",
+        "name": "Wion By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/11d3678b209d426688a88adc01830f1d/version/0",
         "clearkey": "4a366ae3183b4004ba07a895a624835f:b1c67d38e2b6e4fbb75033ed532219f3",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Wion/dash/Wion.mpd"
     },
     {
         "id": "9487065",
-        "name": "Zee 24 GHANTA",
+        "name": "Zee 24 GHANTA By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/4250427f57894b2c904cdd96bbd418ac/version/0",
         "clearkey": "b4a68ccc37d74e0b8b8566f1717cb930:ae76487edbef866f458036c7272bd52a",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Twenty_Four_Ghanta/dash/Zee_Twenty_Four_Ghanta.mpd"
     },
     {
         "id": "9487052",
-        "name": "Zee Action",
+        "name": "Zee Action By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/34108078d7874122b00072cb48a6968a/version/0",
         "clearkey": "484db8870d3d4969b7fcd46632ebd731:cba95737168ce549b657bc1f00393fb0",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Action/dash/Zee_Action.mpd"
     },
     {
         "id": "9487051",
-        "name": "Zee Anmol",
+        "name": "Zee Anmol By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/fa440859759342b48006f01bf79df2b6/version/0",
         "clearkey": "21d4921ab04c4646920d32e9f9ad728d:54bb8209ea8ed7b6198be7b03d3acc39",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Anmol/dash/Zee_Anmol.mpd"
     },
     {
         "id": "9487057",
-        "name": "Zee Anmol Cinema",
+        "name": "Zee Anmol Cinema By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/b9a50d8fab3541af81681eb6bd385eaf/version/0",
         "clearkey": "8ee1515f697a4e0989936a79c535618e:b173a330d0a0420d62f00e93f337babe",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Anmol_Cinema/dash/Zee_Anmol_Cinema.mpd"
     },
     {
         "id": "9504796",
-        "name": "Zee Bangla HD",
+        "name": "Zee Bangla HD By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/dd74c3cd17ff4baca804bce74b811384/version/0",
         "clearkey": "872b4c9c0b704cf1b0647dc207f0903b:f65b5ac9b362a89fbeb8480f49d287dc",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bangla_HD/dash/Zee_Bangla_HD.mpd"
     },
     {
         "id": "9624894",
-        "name": "Zee Bangla Sonar",
+        "name": "Zee Bangla Sonar By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/f508a6918aac461382774c4a34f50c30/version/0",
         "clearkey": "7b66f8ca00374a628343c007ce4248af:b73649719a15ff689dce1e40c7d14ff0",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bangla_Cinema/dash/Zee_Bangla_Cinema.mpd"
     },
     {
         "id": "9825959",
-        "name": "ZEE Bharat",
+        "name": "ZEE Bharat By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/f852d000d92b402e9693d41a1cd6528b/version/0",
         "clearkey": "1dfaed90c5574ae9ae6ad549529e3d18:5bc47a677874d161c364cec7da5595d8",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_BHARAT/dash/Zee_BHARAT.mpd"
     },
     {
         "id": "9825962",
-        "name": "Zee Bihar Jharkhand",
+        "name": "Zee Bihar Jharkhand By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/90c072dc5c8a4136a167cadeb02d1445/version/0",
         "clearkey": "6d477b6e5624487badfad365fca4d9e8:ca01ec1039acbaba0e47dddc9c6b3e42",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bihar_Jharkhand/dash/Zee_Bihar_Jharkhand.mpd"
     },
     {
         "id": "9624887",
-        "name": "Zee Biskope",
+        "name": "Zee Biskope By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/097a839840ae4dd3acde3233b9a05a78/version/0",
         "clearkey": "16989caccc5c4074bac475e0dd4cbfb7:637750bc8da728af15da88b33f37ef49",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Biskope/dash/Zee_Biskope.mpd"
     },
     {
         "id": "9487104",
-        "name": "Zee Bollywood",
+        "name": "Zee Bollywood By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/e1de996d54864c78b8daf60d63974223/version/0",
         "clearkey": "4db335cfe6004e9186d804948d9afaf9:410d8a22513bfcd76de41e1b93e2a2d3",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bollywood/dash/Zee_Bollywood.mpd"
     },
     {
         "id": "9825964",
-        "name": "Zee Business",
+        "name": "Zee Business By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/0eee91d012274ebd863d40ddfb7e497d/version/0",
         "clearkey": "0f49ba7d39fe45369e49c66e63b82201:a5b8ed3a772148eb89d23f1fea2231bd",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Business/dash/Zee_Business.mpd"
     },
     {
         "id": "9487096",
-        "name": "Zee Cinema HD",
+        "name": "Zee Cinema HD By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/c91e031d66e1443a9412978290a260db/version/0",
         "clearkey": "3168e641a9514f9dae70d6e94ec49e6f:772b6e1f00d4235d483a8a08a6f95654",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Cinema_HD/dash/Zee_Cinema_HD.mpd"
     },
     {
         "id": "9624889",
-        "name": "Zee Cinemalu HD",
+        "name": "Zee Cinemalu HD By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/a33211ad359a4cba8b23144e4081ff68/version/0",
         "clearkey": "2944d283e2b94242a15d7f1c9c084f5d:a9eadc789b3ab27207d36107d734e954",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Cinemalu_HD/dash/Zee_Cinemalu_HD.mpd"
     },
     {
         "id": "9624882",
-        "name": "Zee Classic",
+        "name": "Zee Classic By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/97ff8066a4d945d0ad72764a1f58762b/version/0",
         "clearkey": "6806204f260e459b8f595fc0e8971a24:d7799f03c9b035440ef9e1e42eb2f7c2",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Classic/dash/Zee_Classic.mpd"
     },
     {
         "id": "9825961",
-        "name": "Zee Delhi NCR Haryana",
+        "name": "Zee Delhi NCR Haryana By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/ce7d48501c344dbb9fbcbd227a9fc6c7/version/0",
         "clearkey": "87128c175630408e91c55a80e2293c45:f94a08145052cd7a246f4cb2d70dfc03",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_NCR/dash/ZEE_NCR.mpd"
     },
     {
         "id": "9624893",
-        "name": "Zee Kannada HD",
+        "name": "Zee Kannada HD By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/37b5fbe79db34171a1873cf889458149/version/0",
         "clearkey": "4e80b2cef34e44b6b1e62d057565f1c7:08c8f61b29a5933ce70beef43336bc32",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Kannada_HD/dash/Zee_Kannada_HD.mpd"
     },
     {
         "id": "9624895",
-        "name": "Zee Keralam HD",
+        "name": "Zee Keralam HD By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/cb2d529482614186a8ba29d47346902b/version/0",
         "clearkey": "0fd981e6322b45fd8a3c68ca92192034:babd9ce41dd6bf6203e2133f972a6a84",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Keralam_HD/dash/Zee_Keralam_HD.mpd"
     },
     {
         "id": "9504795",
-        "name": "Zee Marathi HD",
+        "name": "Zee Marathi HD By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/9d03463ae16544f2b87dd2e173b22685/version/0",
         "clearkey": "e0e6260340a244feb3d74451af9d3464:4b4cd3f84b6de4e4827b886db633d0f6",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Marathi_HD/dash/Zee_Marathi_HD.mpd"
     },
     {
         "id": "9825963",
-        "name": "Zee MP Chattisgarh",
+        "name": "Zee MP Chattisgarh By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/3dd06e1b5f9f498987b4bad81a153c56/version/0",
         "clearkey": "bcda6062ff7848dc8f1cf322bd65f399:5584aa963c8d84f0a005b33aac1a3ec9",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_MP_Chattisgarh/dash/Zee_MP_Chattisgarh.mpd"
     },
     {
         "id": "9487055",
-        "name": "Zee News",
+        "name": "Zee News By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/087a098c826c480796c1e9ac0ade0d82/version/0",
         "clearkey": "775cd0576c384532a1a80bb7af70264c:09f7f80cea00b766fbae4843da9a1817",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_News/dash/Zee_News.mpd"
     },
     {
         "id": "9649339",
-        "name": "Zee Power",
+        "name": "Zee Power By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/c3166a46bb1945638c6c62bd2aa8bff5/version/0",
         "clearkey": "5c146e11560244a2909377d0750c6b7a:3882241d61cc516c94c6a52388b9d6b5",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Power/dash/Zee_Power.mpd"
     },
     {
         "id": "9825965",
-        "name": "Zee Punjab Haryana Himachal",
+        "name": "Zee Punjab Haryana Himachal By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/6f2eafd18aa04eb8a8e9e712d7f68929/version/0",
         "clearkey": "2db30c16db284190bb6796974a7f5ea8:dce657016e5f75ef4b3b315618ada8fa",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_PUNJAB_HARYANA_HIMACHAL/dash/ZEE_PUNJAB_HARYANA_HIMACHAL.mpd"
     },
     {
         "id": "9624890",
-        "name": "ZEE PUNJABI",
+        "name": "ZEE PUNJABI By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/600751eb0b714c9992c92d8bfc78e814/version/0",
         "clearkey": "16d4f85ddcf34ee5bfd666f49795641b:1da7eeaf595c90453834ea13bc1ecc8a",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_PUNJABI/dash/ZEE_PUNJABI.mpd"
     },
     {
         "id": "9487093",
-        "name": "Zee Sarthak",
+        "name": "Zee Sarthak By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/9e787a13afa1447abde693bf57f7f9db/version/0",
         "clearkey": "c6e7e1bcb8d44364938dacf2f3f99dfe:34c94b5ff3a5e250fc0b9d8fd76de153",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Sarthak/dash/Zee_Sarthak.mpd"
     },
     {
         "id": "9487089",
-        "name": "Zee Talkies HD",
+        "name": "Zee Talkies HD By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/8afbf5d35d83410e9ee9597d9645d3be/version/0",
         "clearkey": "34b1d11c9c5142dd8f91170c105c67c3:3080e77c28f12bd204fe95fc8850be1f",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Talkies_HD/dash/Zee_Talkies_HD.mpd"
     },
     {
         "id": "9624892",
-        "name": "Zee Tamil HD",
+        "name": "Zee Tamil HD By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/5c9c11bbbda849479e58f8759e1fc4d5/version/0",
         "clearkey": "b9e695677b8c4b26826bea123db77534:55018f0287002ad257995f4c8059c979",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_Tamil_HD/dash/ZEE_Tamil_HD.mpd"
     },
     {
         "id": "9624891",
-        "name": "Zee Telugu HD",
+        "name": "Zee Telugu HD By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/3e8e7c08dedc48ee9ed67fc0bc4ecf76/version/0",
         "clearkey": "0cd26d7c8e214eb99270e454b6a6ca65:5d8df4c560bff40b881087ad8d91923b",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_Telugu_HD/dash/ZEE_Telugu_HD.mpd"
     },
     {
         "id": "9649000",
-        "name": "Zee Thirai",
+        "name": "Zee Thirai By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/cef53bf4b0cd4d79913452f6f645c13f/version/0",
         "clearkey": "8d2ca47c3de14eb7b9d856450e35d07f:2376178c4ab911290ffa5eeadc18428f",
         "mpd": "httpS://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Thirai_SD/dash/Zee_Thirai_SD.mpd"
     },
     {
         "id": "9487083",
-        "name": "ZEE TV HD",
+        "name": "ZEE TV HD By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/04bc627420754c2592f21bb6c37d7f41/version/0",
         "clearkey": "17d992f5e9794e17b45ed96ea38da8c6:7ac70d1a3801499966dae1c36fe5ceac",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_TV_HD/dash/ZEE_TV_HD.mpd"
     },
     {
         "id": "9624888",
-        "name": "Zee Yuva",
+        "name": "Zee Yuva By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/4c0723e870914be8b9e77207a96227cd/version/0",
         "clearkey": "4fe3ad57623f48c1af126791e92c7c19:cc9c032d11946885d9546666d6d536c9",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Yuva/dash/Zee_Yuva.mpd"
     },
     {
         "id": "9650645",
-        "name": "Zee Zest",
+        "name": "Zee Zest By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/d2cc8c4a35c44b0bb21c05185150f4a0/version/0",
         "clearkey": "0637430f67d3422cba290675f4e7fa42:466be9b522ca65c153e913fab23ca2ee",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd"
     },
     {
         "id": "9487091",
-        "name": "Zing",
+        "name": "Zing By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/8ec419e798e644fca91ae4e11f182a1c/version/0",
         "clearkey": "f29172afc3574357bbee56e214e8f5ee:68e812a4caa4e28b1ea599bfce030317",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zing/dash/Zing.mpd"
     },
     {
         "id": "9487084",
-        "name": "Zoom",
+        "name": "Zoom By Premium PlugX",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/f84de3464c0a4609ac222605bd3b3bfe/version/0",
         "clearkey": "112990afe16c47ef9e3a13232ee6da36:e8ec2992e190423a653de176f076d260",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zoom/dash/Zoom.mpd"
