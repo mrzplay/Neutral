@@ -248,7 +248,7 @@
         "id": "9624893",
         "name": "Zee Kannada HD",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/37b5fbe79db34171a1873cf889458149/version/0",
-        "clearkey": "35cfae7fd83c4c85843b4f688b38ce92:a2b2a2da9da104b3d7dc335d42591dee",
+        "clearkey": "35cfae7fd83c4c85843b4f688b38ce92:5577f98afb6e44ca6c558cff57635116",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Kannada_HD/dash/Zee_Kannada_HD.mpd"
     },
     {
@@ -345,7 +345,7 @@
     {
         "id": "9624888",
         "name": "Zee Yuva",
-        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/4c0723e870914be8b9e77207a96227cd/version/0",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/80364481b9f54025a4b17b7f1ca3d469/version/0",
         "clearkey": "29ffe37cae9d4ac99999e578346f3926:e481ab1da271d55a764ef24a81a76428",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Yuva/dash/Zee_Yuva.mpd"
     },
