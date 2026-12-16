@@ -248,7 +248,7 @@
         "id": "9624893",
         "name": "Zee Kannada HD",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/37b5fbe79db34171a1873cf889458149/version/0",
-        "clearkey": "35cfae7fd83c4c85843b4f688b38ce92:5577f98afb6e44ca6c558cff57635116",
+        "clearkey": "35cfae7fd83c4c85843b4f688b38ce92:a2b2a2da9da104b3d7dc335d42591dee",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Kannada_HD/dash/Zee_Kannada_HD.mpd"
     },
     {
@@ -297,7 +297,7 @@
         "id": "9624890",
         "name": "ZEE PUNJABI",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/600751eb0b714c9992c92d8bfc78e814/version/0",
-        "clearkey": "04bd6c4ed6174727a33b1ce7cf949893:5bc7feed578406d00aa118fbdd9ebcfa",
+        "clearkey": "04bd6c4ed6174727a33b1ce7cf949893:65b8860c1f713800f20adb1ac47eb944",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_PUNJABI/dash/ZEE_PUNJABI.mpd"
     },
     {
