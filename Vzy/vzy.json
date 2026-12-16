@@ -45,7 +45,7 @@
         "id": "9624885",
         "name": "Anmol Cinema 2",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/74146d693d6640009a5ed2db2e0c9643/version/0",
-        "clearkey": "ac34fdbdf73a4ad5978568001537b571:67c63d10575c3a48650b3e4b4767cc18",
+        "clearkey": "d397e378864040ef82c4f0dcad0819ec:f7d992df86e35426537f54e7524f1596",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Anmol_Cinema_2/dash/Anmol_Cinema_2.mpd"
     },
     {
@@ -150,7 +150,7 @@
         "id": "9487052",
         "name": "Zee Action",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/34108078d7874122b00072cb48a6968a/version/0",
-        "clearkey": "352255274a9e4c55a0199d8978741276:067f881bd0dda7c74206415bb5dfd750",
+        "clearkey": "d61619263d4149b7874787772ca19d7c:8395492475aa12c2dcefa5c6d9090671",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Action/dash/Zee_Action.mpd"
     },
     {
@@ -283,7 +283,7 @@
         "id": "9649339",
         "name": "Zee Power",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/c3166a46bb1945638c6c62bd2aa8bff5/version/0",
-        "clearkey": "7b48db3802fb4888a493b828917a919b:92408a7ba1c83ae8b8c824a45b946d18",
+        "clearkey": "e7185a68d61944d2805ffc82bd7099cd:e00256968407eed90bbf6f03cc619f6b",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Power/dash/Zee_Power.mpd"
     },
     {
