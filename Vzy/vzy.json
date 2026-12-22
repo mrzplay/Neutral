@@ -45,14 +45,14 @@
         "id": "9883896",
         "name": "Adithya TV",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/a494e2312fb443b893e5b7d8b05ccbc1/version/0",
-        "clearkey": "616b00f350744c0db3a91a6a50641ac0:0a05f9b010ca7fd600d4c777625ca408",
+        "clearkey": "e5ff46f9e617468e97936bc5918b685d:99895c4ad4b9ee8eaf44957f57098ade",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Adithya_TV/dash/Adithya_TV.mpd"
     },
     {
         "id": "9624885",
         "name": "Anmol Cinema 2",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/74146d693d6640009a5ed2db2e0c9643/version/0",
-        "clearkey": "f6ade91d23794fd08ca1a8401e16796b:9d4de2ac959ee0af5c906ad20b5a2fb5",
+        "clearkey": "71bdd93543604a8683be1390eddb0f1a:7e08f94a441387878ac3744e725aedf6",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Anmol_Cinema_2/dash/Anmol_Cinema_2.mpd"
     },
     {
@@ -164,7 +164,7 @@
         "id": "9883911",
         "name": "Sun Bangla HD",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/06c21cca6e174ad993700e8b81d7012c/version/0",
-        "clearkey": "bab28959ed7245589de8bdfe94540dcc:1f5d7634b4d90471724a4fa9cb8a182b",
+        "clearkey": "ee5c14c7e4d849dd992dba7adb384406:7e307ccacedc35c9c4e369a851e4665c",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sun_Bangla_HD/dash/Sun_Bangla_HD.mpd"
     },
     {
@@ -325,7 +325,7 @@
         "id": "9487052",
         "name": "Zee Action",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/34108078d7874122b00072cb48a6968a/version/0",
-        "clearkey": "ab9de1a95f174d48a27ccc4475ac2760:23f6cd51202ed17c83018475eaabeb16",
+        "clearkey": "9db5873ea47c46cf8e949574f9fed434:06466a43d65b9e2b8424d9c2628764e0",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Action/dash/Zee_Action.mpd"
     },
     {
@@ -353,7 +353,7 @@
         "id": "9624894",
         "name": "Zee Bangla Sonar",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/f508a6918aac461382774c4a34f50c30/version/0",
-        "clearkey": "2db0d34738494688a6583044477e16f5:e8a9dc1fa84111e808f84a2a8d378299",
+        "clearkey": "2db0d34738494688a6583044477e16f5:cbdef386b665601e2eade237c504adca",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bangla_Cinema/dash/Zee_Bangla_Cinema.mpd"
     },
     {
@@ -409,7 +409,7 @@
         "id": "9624882",
         "name": "Zee Classic",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/97ff8066a4d945d0ad72764a1f58762b/version/0",
-        "clearkey": "ecd10322d39e4d5eb05c6e1382a76930:1ac29736d3607e57c988169fb8c7d530",
+        "clearkey": "ecd10322d39e4d5eb05c6e1382a76930:0ecaa7f87629e4edc86d2867de70fae6",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Classic/dash/Zee_Classic.mpd"
     },
     {
@@ -458,7 +458,7 @@
         "id": "9649339",
         "name": "Zee Power",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/c3166a46bb1945638c6c62bd2aa8bff5/version/0",
-        "clearkey": "572229cfa2894539981acf095c483604:28d1b3f29968b6afbdc6bb9f345b0120",
+        "clearkey": "93221282614e430f8ea72fbe517e1ac6:5b1288250caac03abce759969fabf51b",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Power/dash/Zee_Power.mpd"
     },
     {
