@@ -45,7 +45,7 @@
         "id": "9624885",
         "name": "Anmol Cinema 2",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/74146d693d6640009a5ed2db2e0c9643/version/0",
-        "clearkey": "5520aef7e39040ee841be83e6fb3075a:4f6ef18396cd1df5b647f9d1506b7726",
+        "clearkey": "abf426d705894b3e9b7a3f23274ec444:7fe43d2c90bbbe1c020cd149d0d659f5",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Anmol_Cinema_2/dash/Anmol_Cinema_2.mpd"
     },
     {
@@ -150,7 +150,7 @@
         "id": "9487052",
         "name": "Zee Action",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/34108078d7874122b00072cb48a6968a/version/0",
-        "clearkey": "554a73647ada4bbc8b3da6d5ff1fa333:30f2c29247ba465de5f788f6f083b0ae",
+        "clearkey": "ad4bb7d8d32e4ac3bbe27fd5baa5e30f:4bc404e4593542bdc1223658b27c7f35",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Action/dash/Zee_Action.mpd"
     },
     {
@@ -283,7 +283,7 @@
         "id": "9649339",
         "name": "Zee Power",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/c3166a46bb1945638c6c62bd2aa8bff5/version/0",
-        "clearkey": "a7e3fb7049ad4f0cba488ccfba4e2b41:c60b632932f18dfdaba2e480052097b9",
+        "clearkey": "555aa18a2f694aafaa84623fd4578e5a:d1c57418eed4aa3f2705b27360452f5b",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Power/dash/Zee_Power.mpd"
     },
     {
@@ -303,7 +303,7 @@
     {
         "id": "9487093",
         "name": "Zee Sarthak",
-        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/c86007cd6db744eeb8b6f8431e4f363a/version/0",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/9e787a13afa1447abde693bf57f7f9db/version/0",
         "clearkey": "4f892fa8a9c14b78a0519bfc6c8b50a4:c8cea4efcef798b9c98b1cd90937848e",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Sarthak/dash/Zee_Sarthak.mpd"
     },
