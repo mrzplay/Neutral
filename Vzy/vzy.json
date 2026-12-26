@@ -135,7 +135,7 @@
     {
         "id": "9487082",
         "name": "Wion",
-        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/11d3678b209d426688a88adc01830f1d/version/0",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/938610751fea47dbbaa97beae47fdc12/version/0",
         "clearkey": "596c08b4ea304b209ab75bc853dfef65:1eab5361e5220a3b8e6a932e5f9aaa9f",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Wion/dash/Wion.mpd"
     },
@@ -205,7 +205,7 @@
     {
         "id": "9487104",
         "name": "Zee Bollywood",
-        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/e05e21a01b244152819c56ff0d98e091/version/0",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/e1de996d54864c78b8daf60d63974223/version/0",
         "clearkey": "ff6efb5797554157997621b67e2e9716:f333b1b1d4432eea16522ecd54f3c6a4",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Bollywood/dash/Zee_Bollywood.mpd"
     },
@@ -338,7 +338,7 @@
     {
         "id": "9487083",
         "name": "ZEE TV HD",
-        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/5b482a5812954a6283eee57219904e56/version/0",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/04bc627420754c2592f21bb6c37d7f41/version/0",
         "clearkey": "bb888b330bfb4458a4f094ae6eca87b4:f0666e7d85f127bd636e55ccd8d7b23e",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_TV_HD/dash/ZEE_TV_HD.mpd"
     },
