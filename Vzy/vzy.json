@@ -161,6 +161,13 @@
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sansad_TV_2_HD/hls_fta/Sansad_TV_2_HD.m3u8"
     },
     {
+        "id": "9883911",
+        "name": "Sun Bangla HD",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/06c21cca6e174ad993700e8b81d7012c/version/0",
+        "clearkey": "",
+        "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Sun_Bangla_HD/hls_fta/Sun_Bangla_HD.m3u8"
+    },
+    {
         "id": "9883901",
         "name": "Sun Gemini Comedy",
         "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/4c8c26d7fa704da09c38184aeb4f1648/version/0",
