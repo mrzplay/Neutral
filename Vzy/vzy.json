@@ -520,7 +520,7 @@
     {
         "id": "9487083",
         "name": "ZEE TV HD",
-        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/04bc627420754c2592f21bb6c37d7f41/version/0",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/5b482a5812954a6283eee57219904e56/version/0",
         "clearkey": "d055917e0eed4ceebff2081c830e1fdd:24577e550550f72aa99fc3d2e2dd63c9",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/ZEE_TV_HD/dash/ZEE_TV_HD.mpd"
     },
@@ -534,7 +534,7 @@
     {
         "id": "9650645",
         "name": "Zee Zest",
-        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/180b6b1cab5e4dd4bd44f50d80045491/version/0",
+        "logo": "https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/d2cc8c4a35c44b0bb21c05185150f4a0/version/0",
         "clearkey": "a495ac6625a04d2ca866771012d52061:2c7acd919ff2885de9391fa527cf2caa",
         "mpd": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd"
     },
